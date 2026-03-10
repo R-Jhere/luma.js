@@ -883,3 +883,4 @@ MIT License – feel free to use in any project!
 ---
 
 **Next:** Step 2 will add `LumaAnimate` for scroll triggers, hover effects, and micro-interactions!
+# LUMA.js
